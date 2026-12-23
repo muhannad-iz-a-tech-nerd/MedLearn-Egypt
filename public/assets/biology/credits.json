@@ -1,0 +1,76 @@
+{
+  "assets": [
+    {
+      "file": "/assets/biology/body/circulatory.svg",
+      "title": "Circulatory System en",
+      "source": "https://commons.wikimedia.org/wiki/File:Circulatory_System_en.svg",
+      "author": "LadyofHats / Mariana Ruiz Villarreal",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Circulatory_System_en.svg"
+    },
+    {
+      "file": "/assets/biology/body/respiratory.png",
+      "title": "Human respiratory system",
+      "source": "https://commons.wikimedia.org/wiki/File:Human_respiratory_system-NIH.PNG",
+      "author": "National Heart, Lung, and Blood Institute",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Human_respiratory_system-NIH.PNG"
+    },
+    {
+      "file": "/assets/biology/body/digestive.svg",
+      "title": "Digestive system diagram en",
+      "source": "https://commons.wikimedia.org/wiki/File:Digestive_system_diagram_en.svg",
+      "author": "LadyofHats and Jmarchn",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Digestive_system_diagram_en.svg"
+    },
+    {
+      "file": "/assets/biology/body/urinary.svg",
+      "title": "Urinary system",
+      "source": "https://commons.wikimedia.org/wiki/File:Urinary_system.svg",
+      "author": "Jordi March i Nogué",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "file": "/assets/biology/body/nervous.svg",
+      "title": "Nervous system",
+      "source": "https://commons.wikimedia.org/wiki/File:Nervous_system.svg",
+      "author": "Termininja",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "file": "/assets/biology/cells/human.svg",
+      "title": "Human SwissBioPics cell",
+      "source": "https://www.swissbiopics.org/api/9606/sl/0049,0046,0173",
+      "author": "Swiss-Prot group / SIB Swiss Institute of Bioinformatics",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "file": "/assets/biology/cells/plant.svg",
+      "title": "Arabidopsis SwissBioPics cell",
+      "source": "https://www.swissbiopics.org/api/3702/sl/0049,0046,0173",
+      "author": "Swiss-Prot group / SIB Swiss Institute of Bioinformatics",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "file": "/assets/biology/3d/",
+      "title": "BodyParts3D prototype meshes",
+      "source": "https://lifesciencedb.jp/bp3d/?lng=en",
+      "author": "Database Center for Life Science",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    },
+    {
+      "file": "/vendor/three/",
+      "title": "Three.js",
+      "source": "https://threejs.org/",
+      "author": "Three.js Authors",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/mrdoob/three.js/blob/r180/LICENSE"
+    }
+  ]
+}
